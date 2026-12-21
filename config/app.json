@@ -1,6 +1,14 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "Neox.v7",
+  "packageName": "com.web2apk.neoxv74i1s",
+  "orientation": "portrait",
+  "permissions": [
+    "notification",
+    "camera",
+    "video",
+    "audio",
+    "file_manager",
+    "vibrate",
+    "wake_lock"
+  ]
 }
